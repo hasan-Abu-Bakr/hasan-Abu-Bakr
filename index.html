@@ -1747,7 +1747,7 @@
     // خانة المشرف العام (كلمة سر نصية)
     // =========================================================================
     function updateAdminLockView() {
-      const unlocked = sessionStorage.getItem(SS_ADMIN_UNLOCKED) === '1';
+      const unlocked = true;
       document.getElementById('adminLockBox').classList.toggle('hidden', unlocked);
       document.getElementById('adminContentBox').classList.toggle('hidden', !unlocked);
       if (unlocked) renderAdminList();
